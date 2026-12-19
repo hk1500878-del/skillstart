@@ -1,0 +1,690 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkillStart helps students discover digital skills, learn through free resources and build practical projects.">
+  <title>SkillStart - Learn Skills. Build Your Future.</title>
+
+  <!-- Connect CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Connect JavaScript -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <button class="brand" data-page="home">
+        <span class="brand-mark">S</span>
+        <span>SkillStart<span class="brand-accent">.</span>
+          <small>LEARN · PRACTISE · GROW</small>
+        </span>
+      </button>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <button class="nav-link active" data-page="home">Home</button>
+        <button class="nav-link" data-page="skills">Explore Skills</button>
+        <button class="nav-link" data-page="roadmaps">Roadmaps</button>
+        <button class="nav-link" data-page="resources">Resources</button>
+        <button class="nav-link" data-page="projects">Projects</button>
+        <button class="nav-link" data-page="careers">Careers</button>
+        <button class="nav-link" data-page="safety">Safety</button>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-button">◐</button>
+        <button class="button button-primary button-small" data-page="skills">
+          Start Learning →
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- 01 HOME PAGE -->
+    <section class="page-section active" data-page-section="home">
+
+      <div class="hero-section">
+        <div class="container hero-grid">
+
+          <div class="hero-copy">
+            <p class="eyebrow">A LEARNING PLATFORM FOR STUDENTS</p>
+
+            <h1>
+              Learn Skills.<br>
+              <span class="gradient-text">Build Your Future.</span>
+            </h1>
+
+            <p class="hero-description">
+              Discover digital skills, explore free learning resources
+              and turn your knowledge into practical projects.
+            </p>
+
+            <div class="hero-actions">
+              <button class="button button-primary" data-page="skills">
+                Explore Skills →
+              </button>
+
+              <button class="button button-secondary" data-page="roadmaps">
+                View Roadmaps
+              </button>
+            </div>
+
+            <p class="hero-note">
+              ✦ Made for school and college students in Pakistan
+              and around the world.
+            </p>
+          </div>
+
+          <div class="hero-visual">
+            <div class="learning-window">
+              <div class="window-top">
+                <span></span><span></span><span></span>
+                <b>YOUR LEARNING SPACE</b>
+              </div>
+
+              <div class="window-content">
+                <h3>Your next step starts here ✦</h3>
+                <p>Choose a skill and start exploring.</p>
+
+                <div class="mini-skills">
+                  <div class="mini-skill">
+                    <span>💻</span>
+                    <b>Web Development</b>
+                    <small>Build websites</small>
+                  </div>
+
+                  <div class="mini-skill">
+                    <span>🎨</span>
+                    <b>Graphic Design</b>
+                    <small>Create designs</small>
+                  </div>
+                </div>
+
+                <div class="window-progress">
+                  <b>Your learning journey</b>
+                  <div class="fake-progress">
+                    <span></span>
+                  </div>
+                </div>
+
+                <div class="window-footer">
+                  <span>Discover</span>
+                  <span>Learn</span>
+                  <span>Practise</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="section-heading centered-heading">
+          <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+          <h2>From curious to confident</h2>
+          <p>Start learning one step at a time.</p>
+        </div>
+
+        <div class="journey-grid">
+          <article class="journey-card">
+            <span class="journey-number">01</span>
+            <div class="journey-icon icon-blue">⌕</div>
+            <h3>Discover</h3>
+            <p>Explore digital skills and choose your interests.</p>
+          </article>
+
+          <article class="journey-card">
+            <span class="journey-number">02</span>
+            <div class="journey-icon icon-green">▤</div>
+            <h3>Learn</h3>
+            <p>Follow beginner-friendly learning roadmaps.</p>
+          </article>
+
+          <article class="journey-card">
+            <span class="journey-number">03</span>
+            <div class="journey-icon icon-orange">✧</div>
+            <h3>Practise</h3>
+            <p>Build small projects using your new skills.</p>
+          </article>
+
+          <article class="journey-card">
+            <span class="journey-number">04</span>
+            <div class="journey-icon icon-purple">↗</div>
+            <h3>Explore Careers</h3>
+            <p>Discover different technology career paths.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="soft-section section-block">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">START EXPLORING</p>
+            <h2>Popular Skill Areas</h2>
+          </div>
+
+          <div class="skill-preview-grid">
+            <article class="preview-card">
+              <span class="skill-icon icon-blue">&lt;/&gt;</span>
+              <h3>Web Development</h3>
+              <p>Learn how websites are created.</p>
+              <button class="card-link" data-open-roadmap="web">
+                Explore Roadmap →
+              </button>
+            </article>
+
+            <article class="preview-card">
+              <span class="skill-icon icon-orange">◈</span>
+              <h3>Graphic Design</h3>
+              <p>Learn colours, layouts and typography.</p>
+              <button class="card-link" data-open-roadmap="design">
+                Explore Roadmap →
+              </button>
+            </article>
+
+            <article class="preview-card">
+              <span class="skill-icon icon-purple">▶</span>
+              <h3>Video Editing</h3>
+              <p>Learn video creation and editing.</p>
+              <button class="card-link" data-open-roadmap="video">
+                Explore Roadmap →
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="cta-panel">
+          <div>
+            <p class="eyebrow eyebrow-light">NOT SURE WHERE TO BEGIN?</p>
+            <h2>Find a skill that fits your interests.</h2>
+            <p>Try our Skill Finder Quiz.</p>
+          </div>
+
+          <button class="button button-light"
+            data-page="skills" data-scroll-to-quiz="true">
+            Find My Skill →
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- 02 EXPLORE SKILLS -->
+    <section class="page-section" data-page-section="skills">
+
+      <div class="page-hero">
+        <div class="container">
+          <p class="eyebrow">FIND YOUR STARTING POINT</p>
+          <h1>Explore <span class="gradient-text">Digital Skills.</span></h1>
+          <p>Choose a skill that matches your interests and start learning.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="skillSearch" type="search"
+            placeholder="Search skills, e.g. coding or design">
+        </label>
+
+        <div class="filter-buttons">
+          <button class="filter-button active" data-skill-filter="all">All Skills</button>
+          <button class="filter-button" data-skill-filter="technology">Technology</button>
+          <button class="filter-button" data-skill-filter="creative">Creative</button>
+          <button class="filter-button" data-skill-filter="business">Business</button>
+        </div>
+
+        <div class="skills-grid">
+
+          <article class="skill-card" data-category="technology"
+            data-search="web development html css javascript coding">
+            <span class="skill-icon icon-blue">&lt;/&gt;</span>
+            <span class="level-pill">Beginner</span>
+            <h3>Web Development</h3>
+            <p>Learn HTML, CSS and JavaScript to build websites.</p>
+            <button class="button button-outline"
+              data-open-roadmap="web">View Roadmap</button>
+          </article>
+
+          <article class="skill-card" data-category="creative"
+            data-search="graphic design colour typography poster">
+            <span class="skill-icon icon-orange">◈</span>
+            <span class="level-pill">Beginner</span>
+            <h3>Graphic Design</h3>
+            <p>Learn design, colours, layouts and typography.</p>
+            <button class="button button-outline"
+              data-open-roadmap="design">View Roadmap</button>
+          </article>
+
+          <article class="skill-card" data-category="creative"
+            data-search="video editing video creation">
+            <span class="skill-icon icon-purple">▶</span>
+            <span class="level-pill">Beginner</span>
+            <h3>Video Editing</h3>
+            <p>Learn to plan, edit and present videos.</p>
+            <button class="button button-outline"
+              data-open-roadmap="video">View Roadmap</button>
+          </article>
+
+          <article class="skill-card" data-category="technology"
+            data-search="programming python coding logic">
+            <span class="skill-icon icon-green">{ }</span>
+            <span class="level-pill">Beginner</span>
+            <h3>Programming</h3>
+            <p>Explore programming logic and basic coding.</p>
+            <button class="button button-outline"
+              data-open-roadmap="programming">View Roadmap</button>
+          </article>
+
+          <article class="skill-card" data-category="business"
+            data-search="digital marketing content online">
+            <span class="skill-icon icon-pink">↗</span>
+            <span class="level-pill">Beginner</span>
+            <h3>Digital Marketing</h3>
+            <p>Learn online communication and content planning.</p>
+            <button class="button button-outline"
+              data-open-roadmap="marketing">View Roadmap</button>
+          </article>
+
+          <article class="skill-card" data-category="technology"
+            data-search="artificial intelligence ai literacy">
+            <span class="skill-icon icon-teal">✳</span>
+            <span class="level-pill">Beginner</span>
+            <h3>AI Literacy</h3>
+            <p>Understand artificial intelligence and use it responsibly.</p>
+            <button class="button button-outline"
+              data-open-roadmap="ai">View Roadmap</button>
+          </article>
+
+        </div>
+
+        <p id="skillsEmpty" class="empty-state" hidden>
+          No matching skills found. Try another search.
+        </p>
+
+      </div>
+
+      <!-- SKILL FINDER QUIZ -->
+      <div class="soft-section section-block" id="skillFinder">
+        <div class="container quiz-panel">
+          <div>
+            <p class="eyebrow">FIND YOUR DIRECTION</p>
+            <h2>Which skill is right for you?</h2>
+            <p>Answer these two questions to get a learning suggestion.</p>
+          </div>
+
+          <form id="skillQuiz">
+
+            <label for="interestSelect">What interests you most?</label>
+            <select id="interestSelect" required>
+              <option value="">Choose your interest</option>
+              <option value="technology">Technology and computers</option>
+              <option value="creative">Creativity and design</option>
+              <option value="business">Business and communication</option>
+              <option value="other">Exploring new ideas</option>
+            </select>
+
+            <label for="goalSelect">What would you like to create?</label>
+            <select id="goalSelect" required>
+              <option value="">Choose your goal</option>
+              <option value="website">A website or application</option>
+              <option value="visual">A design or video</option>
+              <option value="campaign">An online campaign</option>
+              <option value="explore">Explore AI tools</option>
+            </select>
+
+            <button class="button button-primary" type="submit">
+              Find My Skill →
+            </button>
+
+          </form>
+
+          <div id="quizResult" class="quiz-result" hidden></div>
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- 03 ROADMAPS -->
+    <section class="page-section" data-page-section="roadmaps">
+
+      <div class="page-hero">
+        <div class="container">
+          <p class="eyebrow">LEARN STEP BY STEP</p>
+          <h1>Learning <span class="gradient-text">Roadmaps.</span></h1>
+          <p>Choose a learning path and track the steps you complete.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+
+        <div class="roadmap-options">
+          <button class="roadmap-option active" data-roadmap="web">Web Development</button>
+          <button class="roadmap-option" data-roadmap="design">Graphic Design</button>
+          <button class="roadmap-option" data-roadmap="video">Video Editing</button>
+          <button class="roadmap-option" data-roadmap="programming">Programming</button>
+          <button class="roadmap-option" data-roadmap="marketing">Marketing</button>
+          <button class="roadmap-option" data-roadmap="ai">AI Literacy</button>
+        </div>
+
+        <div class="roadmap-panel">
+          <div class="roadmap-heading">
+            <div>
+              <span id="roadmapIcon" class="roadmap-large-icon">&lt;/&gt;</span>
+              <h2 id="roadmapTitle">Web Development</h2>
+              <p id="roadmapDescription">Learn how websites are created.</p>
+            </div>
+
+            <div class="progress-summary">
+              <strong id="progressPercent">0%</strong>
+              <span id="progressCount">0 of 6 steps complete</span>
+            </div>
+          </div>
+
+          <div class="progress-track">
+            <div id="progressBar" class="progress-bar"></div>
+          </div>
+
+          <div id="roadmapSteps" class="roadmap-steps"></div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 04 RESOURCES -->
+    <section class="page-section" data-page-section="resources">
+
+      <div class="page-hero">
+        <div class="container">
+          <p class="eyebrow">LEARN FROM TRUSTED SOURCES</p>
+          <h1>Free Learning <span class="gradient-text">Resources.</span></h1>
+          <p>Explore educational websites and useful learning materials.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+
+        <button id="savedOnlyToggle" class="button button-secondary">
+          ♡ Show saved
+        </button>
+
+        <div class="resource-grid" id="resourceGrid">
+
+          <article class="resource-card" data-resource-id="freecodecamp">
+            <span class="resource-icon icon-blue">&lt;/&gt;</span>
+            <span class="level-pill">Coding</span>
+            <h3>freeCodeCamp</h3>
+            <p>Free coding lessons and practical programming projects.</p>
+            <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            <button class="save-button" aria-pressed="false" aria-label="Save freeCodeCamp">♡</button>
+          </article>
+
+          <article class="resource-card" data-resource-id="mdn">
+            <span class="resource-icon icon-purple">📘</span>
+            <span class="level-pill">Web Development</span>
+            <h3>MDN Web Docs</h3>
+            <p>Documentation and tutorials for HTML, CSS and JavaScript.</p>
+            <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            <button class="save-button" aria-pressed="false" aria-label="Save MDN">♡</button>
+          </article>
+
+          <article class="resource-card" data-resource-id="khan">
+            <span class="resource-icon icon-green">K</span>
+            <span class="level-pill">Education</span>
+            <h3>Khan Academy</h3>
+            <p>Learning resources for different school subjects.</p>
+            <a href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            <button class="save-button" aria-pressed="false" aria-label="Save Khan Academy">♡</button>
+          </article>
+
+          <article class="resource-card" data-resource-id="digiskills">
+            <span class="resource-icon icon-orange">D</span>
+            <span class="level-pill">Pakistan</span>
+            <h3>DigiSkills.pk</h3>
+            <p>Explore digital skills and online training opportunities.</p>
+            <a href="https://www.digiskills.pk/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            <button class="save-button" aria-pressed="false" aria-label="Save DigiSkills">♡</button>
+          </article>
+
+          <article class="resource-card" data-resource-id="codeorg">
+            <span class="resource-icon icon-pink">C</span>
+            <span class="level-pill">Programming</span>
+            <h3>Code.org</h3>
+            <p>Beginner-friendly computer science activities.</p>
+            <a href="https://code.org/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            <button class="save-button" aria-pressed="false" aria-label="Save Code.org">♡</button>
+          </article>
+
+        </div>
+
+        <p id="savedResourcesEmpty" class="empty-state" hidden>
+          No saved resources yet.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- 05 PRACTICE PROJECTS -->
+    <section class="page-section" data-page-section="projects">
+
+      <div class="page-hero">
+        <div class="container">
+          <p class="eyebrow">LEARN BY DOING</p>
+          <h1>Practice <span class="gradient-text">Projects.</span></h1>
+          <p>Build small projects to apply what you learn.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="project-grid">
+
+          <article class="project-card">
+            <span class="skill-icon icon-blue">01</span>
+            <h3>Personal Portfolio</h3>
+            <p>Create a simple website introducing your interests and projects.</p>
+            <button class="button button-outline" data-project="portfolio">View Steps</button>
+          </article>
+
+          <article class="project-card">
+            <span class="skill-icon icon-green">02</span>
+            <h3>To-do List</h3>
+            <p>Create an interactive task list using JavaScript.</p>
+            <button class="button button-outline" data-project="todo">View Steps</button>
+          </article>
+
+          <article class="project-card">
+            <span class="skill-icon icon-orange">03</span>
+            <h3>Digital Poster</h3>
+            <p>Design a clear educational poster.</p>
+            <button class="button button-outline" data-project="poster">View Steps</button>
+          </article>
+
+          <article class="project-card">
+            <span class="skill-icon icon-purple">04</span>
+            <h3>Simple Calculator</h3>
+            <p>Practise numbers, buttons and JavaScript calculations.</p>
+            <button class="button button-outline" data-project="calculator">View Steps</button>
+          </article>
+
+          <article class="project-card">
+            <span class="skill-icon icon-pink">05</span>
+            <h3>Short Video Plan</h3>
+            <p>Plan a short educational video with captions.</p>
+            <button class="button button-outline" data-project="video">View Steps</button>
+          </article>
+
+          <article class="project-card">
+            <span class="skill-icon icon-teal">06</span>
+            <h3>Online Safety Guide</h3>
+            <p>Create a guide to help people stay safe online.</p>
+            <button class="button button-outline" data-project="safety">View Steps</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 06 CAREERS -->
+    <section class="page-section" data-page-section="careers">
+
+      <div class="page-hero">
+        <div class="container">
+          <p class="eyebrow">EXPLORE FUTURE PATHWAYS</p>
+          <h1>Career <span class="gradient-text">Explorer.</span></h1>
+          <p>Discover different careers and the skills they may require.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="career-grid">
+
+          <article class="career-card">
+            <span>💻</span>
+            <h3>Web Developer</h3>
+            <p>Creates and maintains websites.</p>
+            <small>Skills: HTML, CSS, JavaScript.</small>
+          </article>
+
+          <article class="career-card">
+            <span>🎨</span>
+            <h3>Graphic Designer</h3>
+            <p>Creates visual designs and communication materials.</p>
+            <small>Skills: Layout, colour, typography.</small>
+          </article>
+
+          <article class="career-card">
+            <span>📊</span>
+            <h3>Data Analyst</h3>
+            <p>Studies information to identify useful patterns.</p>
+            <small>Skills: Data literacy, spreadsheets, statistics.</small>
+          </article>
+
+          <article class="career-card">
+            <span>🎬</span>
+            <h3>Video Editor</h3>
+            <p>Edits video content and creates visual stories.</p>
+            <small>Skills: Editing, storytelling, sound.</small>
+          </article>
+
+          <article class="career-card">
+            <span>🤖</span>
+            <h3>AI Specialist</h3>
+            <p>Works with artificial intelligence technologies.</p>
+            <small>Skills: Programming, mathematics, AI literacy.</small>
+          </article>
+
+          <article class="career-card">
+            <span>📣</span>
+            <h3>Digital Marketer</h3>
+            <p>Plans responsible digital communication and campaigns.</p>
+            <small>Skills: Communication, content, analytics.</small>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 07 DIGITAL SAFETY -->
+    <section class="page-section" data-page-section="safety">
+
+      <div class="page-hero">
+        <div class="container">
+          <p class="eyebrow">STAY SMART ONLINE</p>
+          <h1>Digital <span class="gradient-text">Safety.</span></h1>
+          <p>Simple habits that help students use the internet more safely.</p>
+        </div>
+      </div>
+
+      <div class="container section-block">
+        <div class="safety-grid">
+
+          <article class="safety-card">
+            <span>🔒</span>
+            <h3>Protect Your Information</h3>
+            <p>Never share passwords, private contact details or personal documents with strangers.</p>
+          </article>
+
+          <article class="safety-card">
+            <span>⚠️</span>
+            <h3>Recognise Suspicious Offers</h3>
+            <p>Be careful with messages promising guaranteed jobs, rewards or money.</p>
+          </article>
+
+          <article class="safety-card">
+            <span>🔗</span>
+            <h3>Check Website Links</h3>
+            <p>Check website addresses before opening links or downloading files.</p>
+          </article>
+
+          <article class="safety-card">
+            <span>🛡️</span>
+            <h3>Use Strong Passwords</h3>
+            <p>Use unique passwords and keep them private.</p>
+          </article>
+
+        </div>
+
+        <div class="safety-note">
+          <h2>Remember</h2>
+          <p>If something online feels suspicious or uncomfortable, stop and ask a trusted adult for help.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- PROJECT DETAILS DIALOG -->
+  <dialog id="projectDialog" class="project-dialog">
+    <div class="dialog-header">
+      <h2 id="dialogTitle">Project Guide</h2>
+      <button id="dialogClose" class="icon-button" aria-label="Close">✕</button>
+    </div>
+
+    <div id="dialogContent"></div>
+  </dialog>
+
+
+  <!-- TOAST MESSAGE -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h2>SkillStart<span class="brand-accent">.</span></h2>
+        <p>Learn Skills. Build Your Future.</p>
+      </div>
+
+      <p>Made for curious students everywhere.</p>
+
+      <p>© <span id="currentYear">2026</span> SkillStart</p>
+    </div>
+  </footer>
+
+</body>
+</html>
